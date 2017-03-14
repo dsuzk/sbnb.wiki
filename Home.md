@@ -1,3 +1,3 @@
 Welcome to the sbnb wiki!
 
-[Presentation](./sbnb_presentation.pdf)
+A presentation explaining the project can be found [here](./sbnb_presentation.pdf). (German)
